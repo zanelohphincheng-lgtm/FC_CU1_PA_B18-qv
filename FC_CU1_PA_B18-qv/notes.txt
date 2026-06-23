@@ -1,0 +1,226 @@
+NOTE:
+    -You should not re-arrange the files/folder structure
+    -You should only add your code on the index.html and css file.
+    -Layout is built with Bootstrap 5.3.2 (assets/css/bootstrap.min.css).
+     index.css only carries the brand colours and a few details Bootstrap
+     can't express (teal palette, hero gradient, no-JS hamburger nav).
+
+BOOTSTRAP ICONS:
+    bi-list
+    bi-inbox
+    bi-lightning-charge
+    bi-chat-dots
+    bi-bar-chart
+    bi-people
+    bi-shield-lock
+    bi-check-circle-fill
+
+COLOR CODE:
+    Navbar:
+        Background Color: #fff
+        Box Shadow: 0 2px 10px rgba(0, 0, 0, 0.1)
+        Logo Color: #0D9488
+        Link Color: #555
+        Link Hover Color: #0D9488
+
+        "Get Started" Button:
+            Background Color: #0D9488
+            Text Color: #fff
+            Hover Background Color: #0F766E
+
+    Hero Section:
+        Background: linear-gradient(135deg, #14b8a6 0%, #0d9488 50%, #2dd4bf 100%)
+        Text Color: #fff
+
+    Body Text:
+        Color: #333
+
+    Section Headings:
+        Color: #134E4A
+
+    Section Subtitles:
+        Color: #6B7280
+
+    Partners Section:
+        Background Color: #fff
+
+    Features Section:
+        Background Color: #F0FDFA
+
+        Feature Card:
+            Background Color: #fff
+            Border: 1px solid #E5E7EB
+
+        Feature Icon Box:
+            Background Color: #14B8A6
+
+        Feature Card Heading Color: #134E4A
+        Feature Card Text Color: #6B7280
+
+    Pricing Section:
+        Background Color: #fff
+
+        Pricing Card:
+            Background Color: #F9FAFB
+
+        Featured Pricing Card:
+            Background Color: #0D9488
+            Text Color: #fff
+
+        Price Color: #0D9488
+        Pricing Card Heading Color: #134E4A
+        Pricing Feature Text Color: #6B7280
+
+    "Get Started" Primary Button:
+        Background Color: #fff
+        Text Color: #0D9488
+
+    "Get Started" Secondary Button:
+        Background Color: transparent
+        Text Color: #0D9488
+        Border: 2px solid #0D9488
+        Hover Background Color: #0D9488
+        Hover Text Color: #fff
+
+    Contact Section:
+        Background Color: #F9FAFB
+
+        Contact Benefits Checkmark Color: #10B981
+        Contact Benefits Text Color: #374151
+
+        Form:
+            Background Color: #fff
+            Box Shadow: 0 4px 6px rgba(0, 0, 0, 0.05)
+            Input Border: 1px solid #D1D5DB
+            Input Focus Border Color: #0D9488
+            Input Focus Box Shadow: 0 0 0 3px rgba(13, 148, 136, 0.1)
+            Label Color: #374151
+
+        Submit Button:
+            Background Color: #0D9488
+            Text Color: #fff
+            Hover Background Color: #0F766E
+
+    Footer:
+        Background Color: #134E4A
+        Text Color: #fff
+        Brand Color: #2DD4BF
+        Link Color: #99F6E4
+        Link Hover Color: #fff
+        Copyright Color: #6B7280
+
+TEXT:
+    Title:
+        PulseDesk - Support That Scales With You
+
+    Nav Menu:
+        bi-list (hamburger toggle)
+        Features
+        Pricing
+        Contact
+        Get Started
+
+    Hero Section:
+        Support That Scales With You
+        Deliver fast, personal customer support from one shared inbox. Happier customers, calmer teams.
+        Start Free Trial
+
+    Partners Section:
+        Trusted By Growing Teams
+        Helping support teams delight customers everywhere
+
+        Partner Logos (use provided images):
+            nimbus-logo.png
+            vertex-logo.png
+            quanta-logo.png
+            lumora-logo.png
+            orbital-logo.png
+
+    Features Section:
+        Built For Better Support
+        Everything your team needs to resolve tickets faster
+
+        Card 1:
+            Shared Inbox
+            Bring every email, chat, and message into one collaborative inbox so nothing slips through the cracks.
+
+        Card 2:
+            bi-lightning-charge
+            Automation Rules
+            Auto-assign, tag, and route incoming tickets with simple rules that save your team hours every week.
+
+        Card 3:
+            bi-chat-dots
+            Live Chat
+            Answer customers in real time with a lightweight chat widget that drops onto any page in minutes.
+
+        Card 4:
+            bi-bar-chart
+            Insightful Reports
+            Track response times, resolution rates, and satisfaction to keep improving the support you deliver.
+
+        Card 5:
+            bi-people
+            Team Collaboration
+            Leave private notes, mention teammates, and avoid double replies with built-in collision detection.
+
+        Card 6:
+            bi-shield-lock
+            Secure By Default
+            Protect customer data with role-based access, audit logs, and encryption on every conversation.
+
+    Pricing Section:
+        Plans For Every Team
+        Choose the plan that fits your needs
+
+        Starter:
+            $12/month
+            Up to 3 agents
+            Shared inbox
+            Email support
+            Basic reports
+            Get Started
+
+        Growth (Featured):
+            $39/month
+            Up to 15 agents
+            Automation rules
+            Live chat widget
+            Advanced reports
+            Get Started
+
+        Scale:
+            $89/month
+            Unlimited agents
+            Custom workflows
+            24/7 priority support
+            API access
+            Get Started
+
+    Contact Section:
+        Talk To Our Team
+        See how PulseDesk can transform your customer support. Fill out the form and our team will get back to you within 24 hours.
+
+        Benefits:
+            (each prefixed with bi-check-circle-fill)
+            Personalized product walkthrough
+            Migration help from your current tool
+            No credit card required
+
+        Form Fields:
+            Full Name (placeholder: Jane Doe)
+            Email Address (placeholder: jane@company.com)
+            Company Name (placeholder: Your Company)
+            Message (placeholder: Tell us about your support needs...)
+            Send Message
+
+    Footer:
+        PulseDesk
+        Helping teams support better since 2024
+
+        Links:
+            Privacy Policy
+            Terms of Service
+            Contact Us
+
+        © 2024 PulseDesk. All rights reserved.

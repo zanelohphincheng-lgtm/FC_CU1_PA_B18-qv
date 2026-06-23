@@ -1,0 +1,243 @@
+/* Add your CSS styles here */
+:root{
+    --primary-color: #0D9488;
+    --nav-link: #555;
+    --secondary-color: #134E4A;
+    --bg-features-section: #F0FDFA;
+}
+body{
+    margin: 0;
+}
+/* @media (min-width: 992px) {
+    .header {grid-area: 1 / span 6;}
+    .menu {grid-area: 2 / span 1;}
+    .content {grid-area: 2 / span 4;}
+    .facts {grid-area: 3 / span 6;}
+    .footer {grid-area: 4 / span 6;}
+}
+
+@media (min-width: 768px) {
+    .header {grid-area: 1 / span 6;}
+    .menu {grid-area: 2 / span 1;}
+    .content {grid-area: 2 / span 4;}
+    .facts {grid-area: 2 / span 1;}
+    .footer {grid-area: 3 / span 6;}
+}
+
+@media (max-width: 767px) {
+    .header {grid-area: 1 / span 6;}
+    .menu {grid-area: 2 / span 1;}
+    .content {grid-area: 2 / span 4;}
+    .facts {grid-area: 2 / span 1;}
+    .footer {grid-area: 3 / span 6;}
+} */
+/* Nav Start */
+nav{
+    margin-top: 0px;
+}
+.navbar-brand{
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-top: 5px;
+    margin-bottom:5px;
+}
+.nav-link{
+    color: var(--nav-link);
+    font-weight: 500;
+}
+.nav-item{
+    margin: 5px;
+}
+.btn-get-started{
+    padding: 0;
+    background-color: var(--primary-color);
+}
+.navbar-toggler{
+    color: var(--primary-color);
+}
+/* Nav End */
+
+/* Hero Content Start */
+.btn-trial{
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+}
+.text-trial{
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 20px;
+}
+.hero-main{
+    color:white;
+    font-weight: bold;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+.hero-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-size: 20px;
+    margin: 30px;
+}
+.hero-section{
+    background-color: var(--primary-color);
+    max-height: 500px;
+}
+/* Hero Content End */
+
+/* Support-Section Start */
+.support-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.support-section h3{
+    font-size: 40px;
+    color: var(--secondary-color);
+}
+.support-section p{
+    margin-bottom: 50px;
+    font-size: 19px;
+}
+.support-teams{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 80px;
+}
+.support-teams img{
+    max-width: 150px;
+    max-height: 100px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+/* Support Section End */
+
+/* Features Section Start */
+.features-section{
+    background-color: var(--bg-features-section);
+    padding-bottom: 20px;
+}
+.features-section h3{
+    padding-top: 10px;
+    font-size: 40px;
+    color: var(--secondary-color);
+    text-align: center;
+}
+.features-section p{
+    margin: 30px;
+    font-size: 19px;
+    text-align: center;
+}
+.icon-design{
+    background-color: #14B8A6;
+    color: white;
+    max-width: 60px;
+    max-height: 60px;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 15px;
+}
+.features-section .card-title{
+    display: flex;
+    justify-content: flex-start;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+/* Features Section End */
+
+/* Pricing Section Start */
+.pricing-section{
+    text-align: center;
+    margin-top: 15px;
+}
+.pricing-section .card{
+    border-radius: 25px;
+    min-height:510px;
+}
+.pricing-section h3{
+    padding-top: 10px;
+    font-size: 40px;
+    color: var(--secondary-color);
+    text-align: center;
+}
+.pricing-section p{
+    margin: 30px;
+    font-size: 19px;
+    text-align: center;
+}
+.pricing-section .plan-card-2{
+    background-color: var(--primary-color);
+    color: white !important;
+    border-radius: 25px;
+    min-height:510px;
+}
+.pricing-section .card-title{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: var(--secondary-color);
+}
+.pricing-section .card-title-2{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: white;
+}
+.price-tag{
+    color: var(--primary-color);
+    font-size: 40px;
+}
+.price-tag-2{
+    color: white;
+    font-size: 40px;
+}
+.price-month{
+    color: black;
+    font-size: 15px;
+}
+.price-month-2{
+    color: white;
+    font-size: 15px;
+}
+.pricing-section ul{
+    padding: 0;
+    margin-top: 50px;
+}
+.pricing-section li{
+    list-style-type: none;
+    border-bottom: 1px solid rgba(211, 211, 211, 0.477);
+    margin: 25px;
+    padding-bottom: 25px;
+}
+.btn-plan-1 a{
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.btn-plan-2 a{
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--primary-color);
+    background-color: white;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+/* Pricing Section End */
+
+/* Contact Section Start */
